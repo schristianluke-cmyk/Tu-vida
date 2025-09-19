@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Ti 💌</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      font-family: 'Georgia', serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 15px;
+    }
+
+    .carta {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      max-width: 500px;
+      width: 100%;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      text-align: center;
+      animation: aparecer 1.5s ease-in-out;
+    }
+
+    h1 {
+      color: #d6336c;
+      font-size: 1.8em;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.1em;
+      color: #333;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .firma {
+      margin-top: 20px;
+      font-style: italic;
+      color: #555;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background: #d6336c;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #a61e4d;
+    }
+
+    @keyframes aparecer {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="carta">
+    <h1>Mi Amor 💖</h1>
+    <p>
+      Desde que llegaste a mi vida todo es más bonito.  
+      Cada día contigo es un regalo, y hoy quería hacerte este detalle para recordarte cuánto te amo.  
+      Gracias por ser mi apoyo, mi alegría y mi hogar.  
+    </p>
+    <p>
+      Prometo seguir construyendo contigo una historia llena de risas, abrazos y sueños compartidos.  
+    </p>
+    <div class="firma">
+      Con todo mi corazón,<br>
+      Tú niño
+    </div>
+    <button onclick="document.getElementById('musica').play()">🎶 Reproducir nuestra canción</button>
+    <audio id="musica" src="Piel-canela.mp3"></audio>
+  </div>
+</body>
+</html>
